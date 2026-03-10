@@ -1,0 +1,10 @@
+p {
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+li:hover {
+    font-weight: bold;
+    cursor: pointer;
+    color: #ff6f61;
+}
